@@ -1,0 +1,29 @@
+{
+  "name": "navigator-usa-crm",
+  "version": "1.0.0",
+  "description": "CRM Comercial Enterprise em React 18 SPA + Node.js Express para USA COMMERCE integrado ao Bling ERP v3",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js"
+  },
+  "keywords": [
+    "crm",
+    "react18",
+    "tailwind",
+    "bling-v3",
+    "vps-ready",
+    "marketplace",
+    "kanban"
+  ],
+  "author": "USA COMMERCE Engineering",
+  "license": "MIT",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.110.9",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.22.0"
+  }
+}
